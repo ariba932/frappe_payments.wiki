@@ -13,7 +13,7 @@ This repository contains comprehensive documentation for SeerBit integration wit
 
 | Guide | Purpose | Audience | Duration |
 |-------|---------|----------|----------|
-| [🚀 Quick Start Guide](./SEERBIT_QUICK_START.md) | Get started in 15 minutes | New Users | 15 mins |
+| [🚀 Quick Start Guide](https://github.com/ariba932/frappe_payments/wiki/eerBit-ERPNext-Quick-Start-Guide) | Get started in 15 minutes | New Users | 15 mins |
 | [👤 User Guide](./SEERBIT_USER_GUIDE.md) | Complete desktop workflows | End Users | 45 mins |
 | [🔧 Technical Guide](./SEERBIT_TECHNICAL_GUIDE.md) | Architecture & implementation | Developers | 60 mins |
 
